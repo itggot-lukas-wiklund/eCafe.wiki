@@ -7,18 +7,18 @@ Alla knappar ska ha följande gemensamt:
 + Bredd: 200 pixlar
 + Höjd: 56 pixlar
 + Teckenstorlek: 24 pixlar
-## Liten knapp (Där större inte får plats. För att undvika radbrytning)
+## Bred knapp (Där större inte får plats. För att undvika radbrytning.)
++ Bredd: 100%
++ Höjd: 56 pixlar
+### Mobilvariantens förändring
++ Bredd: 100%
+## Liten knapp (Där större inte får plats. Använd denna då bred inte får plats.)
 + Bredd: 150 pixlar
 + Höjd: 42 pixlar
 + Teckenstorlek: 18 pixlar
 ### Mobilvariantens förändring
 + Bredd: 100%
 + Maximal bredd: 150 pixlar
-## Bred knapp
-+ Bredd: 100%
-+ Höjd: 56 pixlar
-### Mobilvariantens förändring
-+ Bredd: 100%
 ## Knappar under formulär eller textfält
 + Bredd: 400 pixlar
 + Höjd: 56 pixlar
