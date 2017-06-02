@@ -43,6 +43,7 @@ Alla knappar ska ha följande gemensamt:
 + Bredd: 100%
 + Maximal bredd: 400 pixlar
 # Tabell
+![](https://i.imgur.com/b8LPqjx.png)
 + Bakgrundsfärg: genomskinlig
 + Bredd: 100%
 + Undre marginal: 21 pixlar
