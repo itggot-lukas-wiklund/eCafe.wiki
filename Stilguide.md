@@ -8,11 +8,13 @@ Alla knappar ska ha följande gemensamt:
 + Höjd: 56 pixlar
 + Teckenstorlek: 24 pixlar
 ## Bred knapp (Där större inte får plats. För att undvika radbrytning.)
+![](https://i.imgur.com/i9Tj8Sw.png)
 + Bredd: 100%
 + Höjd: 56 pixlar
 ### Mobilvariantens förändring
 + Bredd: 100%
 ## Liten knapp (Där större inte får plats. Använd denna då bred inte får plats.)
+![](https://i.imgur.com/akLnKwU.png)
 + Bredd: 150 pixlar
 + Höjd: 42 pixlar
 + Teckenstorlek: 18 pixlar
@@ -20,12 +22,15 @@ Alla knappar ska ha följande gemensamt:
 + Bredd: 100%
 + Maximal bredd: 150 pixlar
 ## Knappar under formulär eller textfält
+![](https://i.imgur.com/8dkXkvS.png)
 + Bredd: 400 pixlar
 + Höjd: 56 pixlar
 ### Mobilvariantens förändring
 + Bredd: 100%
 + Maximal bredd: 400 pixlar
 # Textfält
+![](https://i.imgur.com/X1kGn9M.png)
+![](https://i.imgur.com/koA4IdY.png)
 + Bredd: 400 pixlar
 + Höjd: 56 pixlar
 + Teckenstorlek: 22 pixlar
