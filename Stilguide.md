@@ -39,3 +39,20 @@ Alla knappar ska ha följande gemensamt:
 + Textfärg: svart (#000000)
 + Vänster och höger padding: 32 pixlar
 + Undre marginal: 20 pixlar
+### Mobilvariantens förändring
++ Bredd: 100%
++ Maximal bredd: 400 pixlar
+# Tabell
++ Bakgrundsfärg: genomskinlig
++ Bredd: 100%
++ Undre marginal: 21 pixlar
++ Kant: 1 pixel av färgen #DDDDDD
++ Teckenstorlek: 20 pixlar
+#### Rutor
++ Bakgrundsfärg: vit (#FFFFFF)
++ Kant: 1 pixel av färgen #DDDDDD
++ Padding runt hela: 20 pixlar
+## Mobilvariantens förändring
++ Teckenstorlek: 16 pixlar
+#### Rutor
++ Padding runt hela: 8 pixlar
