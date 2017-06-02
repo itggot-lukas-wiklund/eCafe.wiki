@@ -1,4 +1,3 @@
-#Målgrupp
 eCafés målgrupp är främst ungdomar utan bil eller liknande transportmedel, men även vuxna som arbetar i fält eller på kontor.
 
 Ungdomar kan en fredagskväll sitta i soffan och vilja ha lite snacks. En konflikt för många är att de vill ha godis och läsk, men har långt till affären. Många föräldrar är antingen på fest eller har de druckit så de inte kan köra. Det är då smidigt att ha snacks levererat till sig via drönare.
