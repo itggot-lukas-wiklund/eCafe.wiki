@@ -48,11 +48,11 @@ Alla knappar ska ha följande gemensamt:
 + Undre marginal: 21 pixlar
 + Kant: 1 pixel av färgen #DDDDDD
 + Teckenstorlek: 20 pixlar
-#### Rutor
+### Rutor
 + Bakgrundsfärg: vit (#FFFFFF)
 + Kant: 1 pixel av färgen #DDDDDD
 + Padding runt hela: 20 pixlar
 ## Mobilvariantens förändring
 + Teckenstorlek: 16 pixlar
-#### Rutor
+### Rutor
 + Padding runt hela: 8 pixlar
